@@ -29,10 +29,10 @@ jobs:
       - name: Install Task
         uses: arduino/setup-task@v3.0.0
         with:
-          version: 3.54.0 # github-releases/go-task/task
+          version: 3.55.0 # github-releases/go-task/task
           repo-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Install packages
@@ -59,9 +59,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Run pre-commit hooks via prek
-        uses: j178/prek-action@7b101f8338a08d2bd6fdb3625e4e7692428763a3 # v3.1.1
+        uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
         with:
-          prek-version: v0.5.11
+          prek-version: v0.6.1
   docker:
     runs-on: ubuntu-latest
     permissions:
