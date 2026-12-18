@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends git \
     && rm -rf /var/lib/apt/lists/*
 
 # Install uv by copying the binary from the official image
-COPY --from=ghcr.io/astral-sh/uv:0.13.10-debian@sha256:68732682e3d20e29651553ee502356cc5a1464177ae565edc8d07c5a3282d1a7 /usr/local/bin/uv /bin
+COPY --from=ghcr.io/astral-sh/uv:0.14.0-debian@sha256:332faf2b03b9a6792bad9acdff489884ea2f02b83088b02789461e5e69878987 /usr/local/bin/uv /bin
 
 WORKDIR /app
 
